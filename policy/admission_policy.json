@@ -177,7 +177,7 @@
           "baseUrl": "https://www.ptt.cc",
           "service": "tw.kevinzhang.newshub.extension.ptt.PttExtensionService",
           "protocol": 2,
-          "policyHash": "974635280b574bbf7ba5c4e48ce6eb7fa4ffc8f9b59dde456322b37037ef3edc"
+          "policyHash": "18b6a38cc658e1ec6153e4796f3621f9766cb6f21baced58f9424d9085429223"
         }
       ]
     }
