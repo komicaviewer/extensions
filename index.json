@@ -146,12 +146,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.ptt",
     "name": "NewsHub: PTT",
-    "versionCode": 10,
-    "versionName": "0.4.6",
+    "versionCode": 11,
+    "versionName": "0.4.7",
     "lang": "zh-TW",
-    "apkName": "newshub-ptt-v0.4.6.apk",
+    "apkName": "newshub-ptt-v0.4.7.apk",
     "iconName": "tw.kevinzhang.newshub.extension.ptt.png",
-    "sha256": "86b1652d0414b87e10e874b4531547a630164c4ed6f8b604ec2f8786546e36b1",
+    "sha256": "2d7f3a32563687d8ef0331d066792c33c91980b46125991d2d8f0acc205f7ec1",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.ptt",
