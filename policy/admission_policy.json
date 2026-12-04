@@ -125,7 +125,7 @@
           "baseUrl": "https://2cat.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.TwocatExtensionService",
           "protocol": 2,
-          "policyHash": "f01538a6417e0632004f3a08c6cc1800e9acc84be0dc261ecf98195633a0ec42"
+          "policyHash": "3f76262f9bbbf4193a8405adda91d715437b3802088caa76f6948e38338f64c4"
         },
         {
           "id": "tw.kevinzhang.komica2.sora",
@@ -134,7 +134,7 @@
           "baseUrl": "https://komica1.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.SoraExtensionService",
           "protocol": 2,
-          "policyHash": "2e9f6788904a5f7546292b947af18d65569e2b4152c2a1b0f4aa2952e71da70f"
+          "policyHash": "f535aa17e6feae77e4dc671123ed80495fbff458f5456b765182b5c39dc7d1a9"
         },
         {
           "id": "tw.kevinzhang.komica2.zawarudo",
