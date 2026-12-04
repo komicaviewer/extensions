@@ -98,12 +98,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.komica2",
     "name": "NewsHub: Komica2",
-    "versionCode": 11,
-    "versionName": "0.4.7",
+    "versionCode": 12,
+    "versionName": "0.4.8",
     "lang": "zh-TW",
-    "apkName": "newshub-komica2-v0.4.7.apk",
+    "apkName": "newshub-komica2-v0.4.8.apk",
     "iconName": "tw.kevinzhang.newshub.extension.komica2.png",
-    "sha256": "8d92cca5d3e0df26512f3d72c3d65102f33f2765e47e621b791e3511b80c5097",
+    "sha256": "c1082ced861898be5fb5663afb31c4913a96ba688d05fa4efa74a61f510d7db5",
     "sources": [
       {
         "id": "tw.kevinzhang.komica2.twocat",
@@ -146,12 +146,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.ptt",
     "name": "NewsHub: PTT",
-    "versionCode": 9,
-    "versionName": "0.4.5",
+    "versionCode": 10,
+    "versionName": "0.4.6",
     "lang": "zh-TW",
-    "apkName": "newshub-ptt-v0.4.5.apk",
+    "apkName": "newshub-ptt-v0.4.6.apk",
     "iconName": "tw.kevinzhang.newshub.extension.ptt.png",
-    "sha256": "d6f7d65e96a08cc7ff2a19009fee0393782426a8457d20afe475ff0033d0d483",
+    "sha256": "86b1652d0414b87e10e874b4531547a630164c4ed6f8b604ec2f8786546e36b1",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.ptt",
