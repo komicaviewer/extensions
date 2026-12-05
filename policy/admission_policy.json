@@ -168,7 +168,7 @@
       "module": "nmbxd",
       "name": "NewsHub: X岛",
       "iconName": "tw.kevinzhang.newshub.extension.nmbxd.png",
-      "signerPins": ["16363c77865ea4ae8d75cce49698744e5bc000bef2a571a07373cdf808ae377f"],
+      "signerPins": ["3df4717435423d5ba7adfed43a22a6e18bbeadc8d509d0bea94d82c7b0f2998d"],
       "sources": [
         {
           "id": "tw.kevinzhang.newshub.extension.nmbxd",
