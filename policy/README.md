@@ -14,21 +14,17 @@ Repository 沒有 GitHub Actions workflow。完整流程為：
    versions、Source classes 與 signing certificates。
 3. Distribution publisher GitHub App 只把 allowlist 內的 distribution artifacts push 到
    `automation/extensions-cloudbuild-*` branch，並建立 PR。
-4. 所有 GCP admission 完成後，publisher 對該 PR 的 exact head SHA 寫入
-   `GCP distribution admission / verify` success status。
-5. `main` branch protection 要求該 exact context、`strict=true`/必須跟上最新
-   `main`、PR、linear history、conversation resolution 與無 bypass。只有
-   distribution publisher App 可合併 exact head。
+4. 發佈流程執行 `policy/admission_gate.py`，失敗即不發佈；通過後 publisher 合併
+   該 PR 的 exact head。
+5. `main` branch protection 要求 PR、linear history、conversation resolution，
+   禁止 force push，push 限 distribution publisher App；管理員不受限。
 
-該 status 由 distribution publisher 以 installation token 寫入，不是已刪除的
-GitHub Actions check。Publisher 同時有 Contents write/merge 與 Commit statuses write，
-因此它是對自己剛執行的 GCP admission 自證，不是第二個獨立
-reviewer identity。Branch protection 主要防止其他 identity、未跟上 `main` 或
-沒有 exact status 的 commit 進入。本殘餘風險必須保留在 deployment
-preflight，不得宣稱為獨立 destination approval。
+`main` 不設必要 status check。Publisher 寫入的
+`GCP distribution admission / verify` 只是自身執行結果的紀錄，不是獨立 destination
+approval，也不阻擋合併。手動 policy PR 合併前沒有自動檢查，須由合併者審閱。
 
-在 status context、branch protection 或 App 綁定尚未建立前，Scheduler 與
-publication trigger 必須維持停用。
+在 branch protection 或 App 綁定尚未建立前，Scheduler 與 publication trigger
+必須維持停用。
 
 ## 准入契約
 
