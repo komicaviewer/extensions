@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "expectedReleaseCount": 7,
-  "expectedSourceCount": 13,
+  "expectedReleaseCount": 8,
+  "expectedSourceCount": 14,
   "allowedPackageRemovals": [],
   "trustedRepository": {
     "provisioned": true,
@@ -161,6 +161,23 @@
           "service": "tw.kevinzhang.newshub.extension.mobile01.Mobile01ExtensionService",
           "protocol": 3,
           "policyHash": "6d5f1c025d40a396d73b793ce4a3ff0a23f9495531b7163d2d271b7c5f9e0cdf"
+        }
+      ]
+    },
+    "tw.kevinzhang.newshub.extension.nmbxd": {
+      "module": "nmbxd",
+      "name": "NewsHub: X岛",
+      "iconName": "tw.kevinzhang.newshub.extension.nmbxd.png",
+      "signerPins": ["16363c77865ea4ae8d75cce49698744e5bc000bef2a571a07373cdf808ae377f"],
+      "sources": [
+        {
+          "id": "tw.kevinzhang.newshub.extension.nmbxd",
+          "name": "X岛",
+          "lang": "zh-CN",
+          "baseUrl": "https://www.nmbxd1.com",
+          "service": "tw.kevinzhang.newshub.extension.nmbxd.NmbxdExtensionService",
+          "protocol": 3,
+          "policyHash": "d308e4726885a7cbb1f86159524068fbda40537c42c6ed4484842c1c8e5e5dbe"
         }
       ]
     },
