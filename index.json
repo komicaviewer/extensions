@@ -20,12 +20,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.gamer",
     "name": "NewsHub: Gamer 巴哈姆特",
-    "versionCode": 14,
-    "versionName": "0.0.14",
+    "versionCode": 15,
+    "versionName": "0.0.15",
     "lang": "zh-TW",
-    "apkName": "newshub-gamer-v0.0.14.apk",
+    "apkName": "newshub-gamer-v0.0.15.apk",
     "iconName": "tw.kevinzhang.newshub.extension.gamer.png",
-    "sha256": "b81b1285a95d4baca56f8d02d9ece72bf2ac4fdd6c8259705f53fd96b56e8123",
+    "sha256": "d658d19033203b19ae49358165ddc8e82dc6f70c9020b9fb6f7330780b13209e",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.gamer",
