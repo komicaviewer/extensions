@@ -288,6 +288,13 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
         with self.assertRaisesRegex(AdmissionError, "Source baseUrl differs from destination policy"):
             self.validate()
 
+    def test_rejects_previous_protocol_in_destination_policy(self):
+        package = "tw.kevinzhang.newshub.extension.komica"
+        self.catalog["releases"][package]["sources"][0]["protocol"] = 2
+        self.write_json(self.policy_root / "admission_policy.json", self.catalog)
+        with self.assertRaisesRegex(AdmissionError, "source protocol must equal 3"):
+            self.validate()
+
     def test_rejects_extra_source_metadata_field(self):
         package = "tw.kevinzhang.newshub.extension.komica"
         self.entry(package)["sources"][0]["className"] = "attacker.Source"

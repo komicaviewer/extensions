@@ -133,7 +133,7 @@ class TrustedMetadataFixture:
                         "apkSignerPins": ["1" * 64],
                         "sources": [{
                             "id": "tw.example.source", "service": "tw.example.SourceService",
-                            "protocol": 2,
+                            "protocol": 3,
                             "policyHash": hashlib.sha256(canonical_json(network_policy)).hexdigest(),
                             "networkPolicy": network_policy,
                             "name": "Fixture Source", "lang": "en", "baseUrl": base_url,
@@ -282,6 +282,16 @@ class TrustedMetadataTest(unittest.TestCase):
     def test_rejects_target_mix_match(self):
         (self.fixture.targets / "apk" / "fixture.apk").write_bytes(b"tampered")
         with self.assertRaisesRegex(TrustedMetadataError, "target mix-match"):
+            self.verify()
+
+    def test_rejects_previous_protocol_target(self):
+        path = self.fixture.metadata / "1.targets.json"
+        envelope = json.loads(path.read_text())
+        source = next(iter(envelope["signed"]["targets"].values()))["custom"]["sources"][0]
+        source["protocol"] = 2
+        path.write_bytes(canonical_json(self.fixture.envelope(envelope["signed"], "targets")))
+        self._rewrite_snapshot_for_targets(path.read_bytes())
+        with self.assertRaisesRegex(TrustedMetadataError, "unsupported target Source protocol"):
             self.verify()
 
     def test_rejects_network_policy_hash_mismatch(self):

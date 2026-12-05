@@ -20,7 +20,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://eyny.com",
           "service": "tw.kevinzhang.newshub.extension.eyny.EynyExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "50b0cfb205cbd9e658e176a91e5ba92ea4abd97a088427e5d1db0f1300efdf51"
         }
       ]
@@ -37,7 +37,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://forum.gamer.com.tw",
           "service": "tw.kevinzhang.newshub.extension.gamer.GamerExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "d83562d39c756463f9e5d1ed8028cfde5ba53abb821d5f3c2e45ec71bcefc5dc"
         }
       ]
@@ -54,7 +54,7 @@
           "lang": "en",
           "baseUrl": "https://news.ycombinator.com",
           "service": "tw.kevinzhang.newshub.extension.hackernews.HackerNewsExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "87ecb81f9a175c91143a1400997454dbe552f83c437154c5cc89558209654c24"
         }
       ]
@@ -71,7 +71,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://2cat.org",
           "service": "tw.kevinzhang.newshub.extension.komica.TwocatExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "950e16defa0919fd7aa9eca0ac7929c12a28734bb3b36d6676205bdfe8bcf762"
         },
         {
@@ -80,7 +80,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://komica1.org",
           "service": "tw.kevinzhang.newshub.extension.komica.SoraExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "114604b2aaa52b81b28f2351a712ca7a3d77a82173ac3400cf701099dd3b1255"
         },
         {
@@ -89,7 +89,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://www.akraft.net",
           "service": "tw.kevinzhang.newshub.extension.komica.AkraftExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "2d2d298c9c47ec1d631c73e40010a4f3582059577d2bc805b3c536a483d7433a"
         },
         {
@@ -98,7 +98,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://eclair.nagatoyuki.org",
           "service": "tw.kevinzhang.newshub.extension.komica.NagatoyukiExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "eef264703bf2d8e8daa00b1882b71f6c82a2b2bd3d7b7e596fbcb44a5cadfc14"
         },
         {
@@ -107,7 +107,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://kemono.wtako.net",
           "service": "tw.kevinzhang.newshub.extension.komica.WtakoExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "92741d5558334282df9cc240010ea3ef4a141ced4a5a135311802241f13b2c00"
         }
       ]
@@ -124,7 +124,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://2cat.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.TwocatExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "aeb0eacd19e2110b9a4ee1c4747117f8d485d3a09958f69fbfab546917a4ad09"
         },
         {
@@ -133,7 +133,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://komica1.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.SoraExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "f535aa17e6feae77e4dc671123ed80495fbff458f5456b765182b5c39dc7d1a9"
         },
         {
@@ -142,7 +142,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://majeur.zawarudo.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.ZawarudoExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "585d25644328939cbbed7183690c09749500806832831d34c82632527b3880f6"
         }
       ]
@@ -159,7 +159,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://www.mobile01.com",
           "service": "tw.kevinzhang.newshub.extension.mobile01.Mobile01ExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "6d5f1c025d40a396d73b793ce4a3ff0a23f9495531b7163d2d271b7c5f9e0cdf"
         }
       ]
@@ -176,7 +176,7 @@
           "lang": "zh-TW",
           "baseUrl": "https://www.ptt.cc",
           "service": "tw.kevinzhang.newshub.extension.ptt.PttExtensionService",
-          "protocol": 2,
+          "protocol": 3,
           "policyHash": "18b6a38cc658e1ec6153e4796f3621f9766cb6f21baced58f9424d9085429223"
         }
       ]
