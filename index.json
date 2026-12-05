@@ -98,12 +98,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.komica2",
     "name": "NewsHub: Komica2",
-    "versionCode": 17,
-    "versionName": "0.4.13",
+    "versionCode": 18,
+    "versionName": "0.4.14",
     "lang": "zh-TW",
-    "apkName": "newshub-komica2-v0.4.13.apk",
+    "apkName": "newshub-komica2-v0.4.14.apk",
     "iconName": "tw.kevinzhang.newshub.extension.komica2.png",
-    "sha256": "8a689363a801935e2c2480c7aa7cfa05f48f2302b18cecd79906b8da7cb527b6",
+    "sha256": "bc0624bbfb9f48655199a54aa08cd78aac1eb23ad0de077babba03cbb128750a",
     "sources": [
       {
         "id": "tw.kevinzhang.komica2.twocat",
