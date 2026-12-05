@@ -125,7 +125,7 @@
           "baseUrl": "https://2cat.org",
           "service": "tw.kevinzhang.newshub.extension.komica2.TwocatExtensionService",
           "protocol": 2,
-          "policyHash": "cea4f854ae7947812ee423678ad4c73fc7e23bb0ab5727c2b4fa1d95b4b2a7bf"
+          "policyHash": "aeb0eacd19e2110b9a4ee1c4747117f8d485d3a09958f69fbfab546917a4ad09"
         },
         {
           "id": "tw.kevinzhang.komica2.sora",
