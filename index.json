@@ -2,12 +2,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.eyny",
     "name": "NewsHub: EYNY 伊莉討論區",
-    "versionCode": 12,
-    "versionName": "0.1.11",
+    "versionCode": 13,
+    "versionName": "0.1.12",
     "lang": "zh-TW",
-    "apkName": "newshub-eyny-v0.1.11.apk",
+    "apkName": "newshub-eyny-v0.1.12.apk",
     "iconName": "tw.kevinzhang.newshub.extension.eyny.png",
-    "sha256": "67579041183a58419eb6febc7c7fef69d2722e8da2668401d2f96cbc3e3499d3",
+    "sha256": "89e94a1cd5bcab2eb550eb2b47560f2d05fc0f2bff4f5cc5ba95ff5108a1eeab",
     "sources": [
       {
         "id": "tw.kevinzhang.eyny",
@@ -20,12 +20,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.gamer",
     "name": "NewsHub: Gamer 巴哈姆特",
-    "versionCode": 19,
-    "versionName": "0.0.19",
+    "versionCode": 20,
+    "versionName": "0.0.20",
     "lang": "zh-TW",
-    "apkName": "newshub-gamer-v0.0.19.apk",
+    "apkName": "newshub-gamer-v0.0.20.apk",
     "iconName": "tw.kevinzhang.newshub.extension.gamer.png",
-    "sha256": "d877e1fae4633f076391e46ac10c77960d7a3bd65ee2872beb6bfba1b748bcff",
+    "sha256": "a5d4a682bc1bfcf0ccda002c2ff545dbe9054c3667fc46ff7b51529e1c898783",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.gamer",
@@ -38,12 +38,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.hackernews",
     "name": "NewsHub: Hacker News",
-    "versionCode": 9,
-    "versionName": "0.1.8",
+    "versionCode": 10,
+    "versionName": "0.1.9",
     "lang": "en",
-    "apkName": "newshub-hackernews-v0.1.8.apk",
+    "apkName": "newshub-hackernews-v0.1.9.apk",
     "iconName": "tw.kevinzhang.newshub.extension.hackernews.png",
-    "sha256": "a04f00c1db815a0e2fb21e8ca51a8af36a7793dccf5207bdca1b47cb9dd3df24",
+    "sha256": "9cbd66bd1bcc954550a862a1d7ca51f76851082b0201fb04881efdb85425f463",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.hackernews",
@@ -56,12 +56,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.komica",
     "name": "NewsHub: Komica",
-    "versionCode": 18,
-    "versionName": "0.3.15",
+    "versionCode": 19,
+    "versionName": "0.3.16",
     "lang": "zh-TW",
-    "apkName": "newshub-komica-v0.3.15.apk",
+    "apkName": "newshub-komica-v0.3.16.apk",
     "iconName": "tw.kevinzhang.newshub.extension.komica.png",
-    "sha256": "8013de43799bc89a72d274fd4b80359f48f417536a86bb62dbe463bc4337c74e",
+    "sha256": "abc628c238e43408ff95dde547b482e4622fb42b4c56cabfd27444b591f0178c",
     "sources": [
       {
         "id": "tw.kevinzhang.komica.twocat",
@@ -98,12 +98,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.komica2",
     "name": "NewsHub: Komica2",
-    "versionCode": 21,
-    "versionName": "0.4.17",
+    "versionCode": 22,
+    "versionName": "0.4.18",
     "lang": "zh-TW",
-    "apkName": "newshub-komica2-v0.4.17.apk",
+    "apkName": "newshub-komica2-v0.4.18.apk",
     "iconName": "tw.kevinzhang.newshub.extension.komica2.png",
-    "sha256": "f41a8c7ce7627ce9b661d96dc01647067b31477f7588c8c8ccd92822ec03109d",
+    "sha256": "24e0c2cba30676b97b5402c733e44711182e79826513737447bb05ec01c2e7f4",
     "sources": [
       {
         "id": "tw.kevinzhang.komica2.twocat",
@@ -128,12 +128,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.mobile01",
     "name": "NewsHub: Mobile01",
-    "versionCode": 12,
-    "versionName": "0.1.11",
+    "versionCode": 13,
+    "versionName": "0.1.12",
     "lang": "zh-TW",
-    "apkName": "newshub-mobile01-v0.1.11.apk",
+    "apkName": "newshub-mobile01-v0.1.12.apk",
     "iconName": "tw.kevinzhang.newshub.extension.mobile01.png",
-    "sha256": "dff62f609e4f9b8b6e0fc9e0e2e1f18cd33bd118982d45e37c946ccf2001b016",
+    "sha256": "987074e2a7ce9d89647db43e1caca552fdca77e77c8409ad703761dbedd299ea",
     "sources": [
       {
         "id": "tw.kevinzhang.mobile01",
@@ -146,12 +146,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.nmbxd",
     "name": "NewsHub: X岛",
-    "versionCode": 3,
-    "versionName": "0.1.2",
+    "versionCode": 4,
+    "versionName": "0.1.3",
     "lang": "zh-CN",
-    "apkName": "newshub-nmbxd-v0.1.2.apk",
+    "apkName": "newshub-nmbxd-v0.1.3.apk",
     "iconName": "tw.kevinzhang.newshub.extension.nmbxd.png",
-    "sha256": "e1f533bab1ef25992f6c0196781ce2f9f6a901067068c1293dc6b5400413febb",
+    "sha256": "ce79c079c6f197f85c185c68b3ba7b8e92a6ba263662062bea0f57dda4e685e1",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.nmbxd",
@@ -164,12 +164,12 @@
   {
     "pkg": "tw.kevinzhang.newshub.extension.ptt",
     "name": "NewsHub: PTT",
-    "versionCode": 18,
-    "versionName": "0.4.14",
+    "versionCode": 19,
+    "versionName": "0.4.15",
     "lang": "zh-TW",
-    "apkName": "newshub-ptt-v0.4.14.apk",
+    "apkName": "newshub-ptt-v0.4.15.apk",
     "iconName": "tw.kevinzhang.newshub.extension.ptt.png",
-    "sha256": "06ca9fe50e0348d0d80c95cb1fd0e65b30ceed84da488ccb9b0124688829141c",
+    "sha256": "5d504697008a5d0624eaf42ad7086b8baf0d2d0989ddf7688693f8b76ab3b1c1",
     "sources": [
       {
         "id": "tw.kevinzhang.newshub.extension.ptt",
