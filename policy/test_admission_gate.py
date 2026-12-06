@@ -23,6 +23,7 @@ VERSIONS = {
     "komica": (4, "0.3.1"),
     "komica2": (5, "0.4.1"),
     "mobile01": (2, "0.1.1"),
+    "nmbxd": (1, "0.1.0"),
     "ptt": (3, "0.3.0"),
 }
 
@@ -85,10 +86,11 @@ packages = {{
     'komica': 'tw.kevinzhang.newshub.extension.komica',
     'komica2': 'tw.kevinzhang.newshub.extension.komica2',
     'mobile01': 'tw.kevinzhang.newshub.extension.mobile01',
+    'nmbxd': 'tw.kevinzhang.newshub.extension.nmbxd',
     'ptt': 'tw.kevinzhang.newshub.extension.ptt',
 }}
-versions = {{'eyny': 1, 'gamer': 4, 'hackernews': 1, 'komica': 4, 'komica2': 5, 'mobile01': 2, 'ptt': 3}}
-match = re.fullmatch(r'newshub-(eyny|gamer|hackernews|komica|komica2|mobile01|ptt)-v(.+)\\.apk', os.path.basename(sys.argv[-1]))
+versions = {{'eyny': 1, 'gamer': 4, 'hackernews': 1, 'komica': 4, 'komica2': 5, 'mobile01': 2, 'nmbxd': 1, 'ptt': 3}}
+match = re.fullmatch(r'newshub-(eyny|gamer|hackernews|komica|komica2|mobile01|nmbxd|ptt)-v(.+)\\.apk', os.path.basename(sys.argv[-1]))
 module, version_name = match.groups()
 package = packages[module] + ('.wrong' if {wrong_literal} and module == 'gamer' else '')
 print(f"package: name='{{package}}' versionCode='{{versions[module]}}' versionName='{{version_name}}'")
@@ -290,9 +292,9 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
 
     def test_rejects_previous_protocol_in_destination_policy(self):
         package = "tw.kevinzhang.newshub.extension.komica"
-        self.catalog["releases"][package]["sources"][0]["protocol"] = 2
+        self.catalog["releases"][package]["sources"][0]["protocol"] = 3
         self.write_json(self.policy_root / "admission_policy.json", self.catalog)
-        with self.assertRaisesRegex(AdmissionError, "source protocol must equal 3"):
+        with self.assertRaisesRegex(AdmissionError, "source protocol must equal 4"):
             self.validate()
 
     def test_rejects_extra_source_metadata_field(self):
