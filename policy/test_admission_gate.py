@@ -80,14 +80,14 @@ class AdmissionGateTest(unittest.TestCase):
             f"""#!{sys.executable}
 import os, re, sys
 packages = {{
-    'eyny': 'tw.kevinzhang.newshub.extension.eyny',
-    'gamer': 'tw.kevinzhang.newshub.extension.gamer',
-    'hackernews': 'tw.kevinzhang.newshub.extension.hackernews',
-    'komica': 'tw.kevinzhang.newshub.extension.komica',
-    'komica2': 'tw.kevinzhang.newshub.extension.komica2',
-    'mobile01': 'tw.kevinzhang.newshub.extension.mobile01',
-    'nmbxd': 'tw.kevinzhang.newshub.extension.nmbxd',
-    'ptt': 'tw.kevinzhang.newshub.extension.ptt',
+    'eyny': 'com.twkevinzhang.newshub.extension.eyny',
+    'gamer': 'com.twkevinzhang.newshub.extension.gamer',
+    'hackernews': 'com.twkevinzhang.newshub.extension.hackernews',
+    'komica': 'com.twkevinzhang.newshub.extension.komica',
+    'komica2': 'com.twkevinzhang.newshub.extension.komica2',
+    'mobile01': 'com.twkevinzhang.newshub.extension.mobile01',
+    'nmbxd': 'com.twkevinzhang.newshub.extension.nmbxd',
+    'ptt': 'com.twkevinzhang.newshub.extension.ptt',
 }}
 versions = {{'eyny': 1, 'gamer': 4, 'hackernews': 1, 'komica': 4, 'komica2': 5, 'mobile01': 2, 'nmbxd': 1, 'ptt': 3}}
 match = re.fullmatch(r'newshub-(eyny|gamer|hackernews|komica|komica2|mobile01|nmbxd|ptt)-v(.+)\\.apk', os.path.basename(sys.argv[-1]))
@@ -206,7 +206,7 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
             )
 
     def test_rejects_missing_gamer(self):
-        gamer = "tw.kevinzhang.newshub.extension.gamer"
+        gamer = "com.twkevinzhang.newshub.extension.gamer"
         entry = self.entry(gamer)
         self.entries.remove(entry)
         (self.candidate / "apk" / entry["apkName"]).unlink()
@@ -241,21 +241,21 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
             self.validate(apksigner=self.wrong_apksigner)
 
     def test_rejects_signer_not_pinned_for_its_package(self):
-        gamer = "tw.kevinzhang.newshub.extension.gamer"
+        gamer = "com.twkevinzhang.newshub.extension.gamer"
         self.catalog["releases"][gamer]["signerPins"] = ["1" * 64]
         self.write_json(self.policy_root / "admission_policy.json", self.catalog)
         with self.assertRaisesRegex(AdmissionError, f"APK signer mismatch for {gamer}"):
             self.validate()
 
     def test_rejects_missing_package_signer_pin(self):
-        gamer = "tw.kevinzhang.newshub.extension.gamer"
+        gamer = "com.twkevinzhang.newshub.extension.gamer"
         self.catalog["releases"][gamer]["signerPins"] = []
         self.write_json(self.policy_root / "admission_policy.json", self.catalog)
         with self.assertRaisesRegex(AdmissionError, f"production signer pins are unprovisioned for {gamer}"):
             self.validate()
 
     def test_rejects_version_downgrade(self):
-        gamer = "tw.kevinzhang.newshub.extension.gamer"
+        gamer = "com.twkevinzhang.newshub.extension.gamer"
         base_index = copy.deepcopy(self.entries)
         next(entry for entry in base_index if entry["pkg"] == gamer)["versionCode"] = 5
         self.write_json(self.base / "index.json", base_index)
@@ -277,35 +277,35 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
             self.validate()
 
     def test_rejects_index_source_set_mismatch(self):
-        package = "tw.kevinzhang.newshub.extension.komica"
+        package = "com.twkevinzhang.newshub.extension.komica"
         self.entry(package)["sources"] = self.entry(package)["sources"][:-1]
         self.write_candidate_indexes()
         with self.assertRaisesRegex(AdmissionError, "unexpected index Source set"):
             self.validate()
 
     def test_rejects_source_metadata_not_owned_by_destination_policy(self):
-        package = "tw.kevinzhang.newshub.extension.komica"
+        package = "com.twkevinzhang.newshub.extension.komica"
         self.entry(package)["sources"][0]["baseUrl"] = "https://attacker.example"
         self.write_candidate_indexes()
         with self.assertRaisesRegex(AdmissionError, "Source baseUrl differs from destination policy"):
             self.validate()
 
     def test_rejects_previous_protocol_in_destination_policy(self):
-        package = "tw.kevinzhang.newshub.extension.komica"
-        self.catalog["releases"][package]["sources"][0]["protocol"] = 3
+        package = "com.twkevinzhang.newshub.extension.komica"
+        self.catalog["releases"][package]["sources"][0]["protocol"] = 4
         self.write_json(self.policy_root / "admission_policy.json", self.catalog)
-        with self.assertRaisesRegex(AdmissionError, "source protocol must equal 4"):
+        with self.assertRaisesRegex(AdmissionError, "source protocol must equal 5"):
             self.validate()
 
     def test_rejects_extra_source_metadata_field(self):
-        package = "tw.kevinzhang.newshub.extension.komica"
+        package = "com.twkevinzhang.newshub.extension.komica"
         self.entry(package)["sources"][0]["className"] = "attacker.Source"
         self.write_candidate_indexes()
         with self.assertRaisesRegex(AdmissionError, "source fields must be exactly"):
             self.validate()
 
     def test_rejects_legacy_apk_registry(self):
-        package = "tw.kevinzhang.newshub.extension.komica2"
+        package = "com.twkevinzhang.newshub.extension.komica2"
         _, apk_path, _, _ = self.write_apk(package, legacy_registry={"sources": []})
         self.entry(package)["sha256"] = hashlib.sha256(apk_path.read_bytes()).hexdigest()
         self.write_candidate_indexes()
@@ -313,7 +313,7 @@ print('Signer #1 certificate SHA-256 digest: {fingerprint}')
             self.validate()
 
     def test_rejects_apk_without_dex(self):
-        package = "tw.kevinzhang.newshub.extension.ptt"
+        package = "com.twkevinzhang.newshub.extension.ptt"
         _, apk_path, _, _ = self.write_apk(package, include_classes=False)
         self.entry(package)["sha256"] = hashlib.sha256(apk_path.read_bytes()).hexdigest()
         self.write_candidate_indexes()

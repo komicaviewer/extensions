@@ -358,7 +358,7 @@ def _check_target_custom(custom: object, relative: str) -> None:
             raise TrustedMetadataError(f"invalid or duplicate target Source id: {relative}")
         if not isinstance(source.get("service"), str) or not source["service"]:
             raise TrustedMetadataError(f"invalid target Source service: {relative}")
-        if source.get("protocol") != 4:
+        if source.get("protocol") != 5:
             raise TrustedMetadataError(f"unsupported target Source protocol: {relative}")
         policy_hash = source.get("policyHash")
         if not isinstance(policy_hash, str) or len(policy_hash) != 64 or any(c not in "0123456789abcdef" for c in policy_hash):

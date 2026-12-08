@@ -62,7 +62,7 @@ Gate 必須驗證：
 - 禁止 version downgrade、同版本 APK replacement，以及未預先授權的 package/
   Source 刪除。
 
-每個 Source 的 `protocol` 必須是 `4`。Protocol 4 policy maintenance 與 signed
+每個 Source 的 `protocol` 必須是 `5`。Protocol 5 policy maintenance 與 signed
 distribution 是兩個步驟：先合併 destination-owned policy，不代表可以發佈；必須再由
 受控 production TUF keys 產生版本遞增且內容相符的 targets、snapshot 與 timestamp。
 兩步之間 admission 預期維持 fail closed。
