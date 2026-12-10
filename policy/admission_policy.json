@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "expectedReleaseCount": 8,
-  "expectedSourceCount": 14,
+  "expectedReleaseCount": 10,
+  "expectedSourceCount": 16,
   "allowedPackageRemovals": [
     "tw.kevinzhang.newshub.extension.eyny",
     "tw.kevinzhang.newshub.extension.gamer",
@@ -187,6 +187,40 @@
           "service": "com.twkevinzhang.newshub.extension.nmbxd.NmbxdExtensionService",
           "protocol": 5,
           "policyHash": "d308e4726885a7cbb1f86159524068fbda40537c42c6ed4484842c1c8e5e5dbe"
+        }
+      ]
+    },
+    "com.twkevinzhang.newshub.extension.twochan": {
+      "module": "twochan",
+      "name": "NewsHub: 2chan",
+      "iconName": "com.twkevinzhang.newshub.extension.twochan.png",
+      "signerPins": ["3df4717435423d5ba7adfed43a22a6e18bbeadc8d509d0bea94d82c7b0f2998d"],
+      "sources": [
+        {
+          "id": "com.twkevinzhang.newshub.extension.twochan",
+          "name": "2chan",
+          "lang": "ja",
+          "baseUrl": "https://www.2chan.net",
+          "service": "com.twkevinzhang.newshub.extension.twochan.TwochanExtensionService",
+          "protocol": 5,
+          "policyHash": "f2ea1a8d46ee6a1b5de82b0491171aced404587827727be5746bb19de0ad2a16"
+        }
+      ]
+    },
+    "com.twkevinzhang.newshub.extension.fivech": {
+      "module": "fivech",
+      "name": "NewsHub: 5ch",
+      "iconName": "com.twkevinzhang.newshub.extension.fivech.png",
+      "signerPins": ["3df4717435423d5ba7adfed43a22a6e18bbeadc8d509d0bea94d82c7b0f2998d"],
+      "sources": [
+        {
+          "id": "com.twkevinzhang.newshub.extension.fivech",
+          "name": "5ch",
+          "lang": "ja",
+          "baseUrl": "https://menu.5ch.io",
+          "service": "com.twkevinzhang.newshub.extension.fivech.FivechExtensionService",
+          "protocol": 5,
+          "policyHash": "93e7d1d7848f77df75ca209bb38804b727252608c9a1b5edd2a36ae9728208f8"
         }
       ]
     },

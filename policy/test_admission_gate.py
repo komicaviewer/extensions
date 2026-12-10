@@ -25,6 +25,8 @@ VERSIONS = {
     "mobile01": (2, "0.1.1"),
     "nmbxd": (1, "0.1.0"),
     "ptt": (3, "0.3.0"),
+    "twochan": (1, "0.0.1"),
+    "fivech": (1, "0.0.1"),
 }
 
 
@@ -87,10 +89,12 @@ packages = {{
     'komica2': 'com.twkevinzhang.newshub.extension.komica2',
     'mobile01': 'com.twkevinzhang.newshub.extension.mobile01',
     'nmbxd': 'com.twkevinzhang.newshub.extension.nmbxd',
+    'twochan': 'com.twkevinzhang.newshub.extension.twochan',
+    'fivech': 'com.twkevinzhang.newshub.extension.fivech',
     'ptt': 'com.twkevinzhang.newshub.extension.ptt',
 }}
-versions = {{'eyny': 1, 'gamer': 4, 'hackernews': 1, 'komica': 4, 'komica2': 5, 'mobile01': 2, 'nmbxd': 1, 'ptt': 3}}
-match = re.fullmatch(r'newshub-(eyny|gamer|hackernews|komica|komica2|mobile01|nmbxd|ptt)-v(.+)\\.apk', os.path.basename(sys.argv[-1]))
+versions = {{'eyny': 1, 'gamer': 4, 'hackernews': 1, 'komica': 4, 'komica2': 5, 'mobile01': 2, 'nmbxd': 1, 'ptt': 3, 'twochan': 1, 'fivech': 1}}
+match = re.fullmatch(r'newshub-(eyny|gamer|hackernews|komica|komica2|mobile01|nmbxd|ptt|twochan|fivech)-v(.+)\\.apk', os.path.basename(sys.argv[-1]))
 module, version_name = match.groups()
 package = packages[module] + ('.wrong' if {wrong_literal} and module == 'gamer' else '')
 print(f"package: name='{{package}}' versionCode='{{versions[module]}}' versionName='{{version_name}}'")
