@@ -18,6 +18,24 @@
     ]
   },
   {
+    "pkg": "com.twkevinzhang.newshub.extension.fivech",
+    "name": "NewsHub: 5ch",
+    "versionCode": 1,
+    "versionName": "0.0.1",
+    "lang": "ja",
+    "apkName": "newshub-fivech-v0.0.1.apk",
+    "iconName": "com.twkevinzhang.newshub.extension.fivech.png",
+    "sha256": "06c773dfb7aa957783fd2766939e54c932dd9990a83ed3ab241d6cb7b7cf1a68",
+    "sources": [
+      {
+        "id": "com.twkevinzhang.newshub.extension.fivech",
+        "name": "5ch",
+        "lang": "ja",
+        "baseUrl": "https://menu.5ch.io"
+      }
+    ]
+  },
+  {
     "pkg": "com.twkevinzhang.newshub.extension.gamer",
     "name": "NewsHub: Gamer 巴哈姆特",
     "versionCode": 21,
@@ -176,6 +194,24 @@
         "name": "PTT 批踢踢實業坊",
         "lang": "zh-TW",
         "baseUrl": "https://www.ptt.cc"
+      }
+    ]
+  },
+  {
+    "pkg": "com.twkevinzhang.newshub.extension.twochan",
+    "name": "NewsHub: 2chan",
+    "versionCode": 1,
+    "versionName": "0.0.1",
+    "lang": "ja",
+    "apkName": "newshub-twochan-v0.0.1.apk",
+    "iconName": "com.twkevinzhang.newshub.extension.twochan.png",
+    "sha256": "ce0809f0b07000d44ad15c0d43a675b4fe8f5743caae718612dcc6098aef9c1d",
+    "sources": [
+      {
+        "id": "com.twkevinzhang.newshub.extension.twochan",
+        "name": "2chan",
+        "lang": "ja",
+        "baseUrl": "https://www.2chan.net"
       }
     ]
   }
